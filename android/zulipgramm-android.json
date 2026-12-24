@@ -1,1 +1,6 @@
-{"available":false}
+{
+  "name": "0.4",
+  "code": 4,
+  "apk": "https://github.com/Hacker4077/Zulipgramm-Releases/releases/download/android-0.4/Zulipgramm-0.4.apk",
+  "sha256": "adce9acbd8137e8317071debd3f3be771716c42eba4b4aaef705426f47b66571"
+}
