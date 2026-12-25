@@ -1,1 +1,12 @@
-{"files":[]}
+{
+  "files": [
+    {
+      "name": "Zulipgramm-Setup-0.4.30.exe",
+      "sha256": "08cca45aa95d3abed6340cb229aaa91eb4c6a6ccdfafb9fe6e9a6f8ba0091146"
+    },
+    {
+      "name": "Zulipgramm-portable-0.4.30.exe",
+      "sha256": "0022a7acef7750ba376d2537c2a30f7efef4015d5ebd4155c03cf3c511ff102b"
+    }
+  ]
+}
