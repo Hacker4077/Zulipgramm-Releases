@@ -1,12 +1,12 @@
 {
   "files": [
     {
-      "name": "Zulipgramm-0.4.31-macos-arm64.zip",
-      "sha256": "70466a4e1322a11e84254fbcdcb0015cf83529b414e6eb5fb74d51f0b2de0ba5"
+      "name": "Zulipgramm-0.4.32-macos-arm64.zip",
+      "sha256": "13714b2bf51c1e5ef166157bf59394b8e2c35957fb7c269112c3a92036ac3d8b"
     },
     {
-      "name": "Zulipgramm-0.4.31-macos-x64.zip",
-      "sha256": "9ec859c2dba06b0c13d5ff084d142726799a25d3848a2e5d1ffb0efeb651f0a0"
+      "name": "Zulipgramm-0.4.32-macos-x64.zip",
+      "sha256": "8249cbc23f627ebc33185a5ed7783b04022c1e8404f294c9068d7a2128c522b7"
     }
   ]
 }
