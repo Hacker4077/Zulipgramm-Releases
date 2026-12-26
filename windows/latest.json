@@ -1,12 +1,12 @@
 {
   "files": [
     {
-      "name": "Zulipgramm-Setup-0.4.31.exe",
-      "sha256": "6bfa79b9ba5f7f95343a3e2311ee71c10fae12da7775b9b2c31403071f798299"
+      "name": "Zulipgramm-Setup-0.4.32.exe",
+      "sha256": "21ad961575acf4809dfc12eebf1b880709d03e0ed9f7768a9ddfc8b417902e21"
     },
     {
-      "name": "Zulipgramm-portable-0.4.31.exe",
-      "sha256": "b4a3b2795ec8c4ce4e2f51699534c87d958f0b8c5bdb61406d0cca49ba383fcb"
+      "name": "Zulipgramm-portable-0.4.32.exe",
+      "sha256": "bfb4b8ac39a72935c8a233e78a04b2429faa2c5ba8dc5ed5d6b9ead19a53734d"
     }
   ]
 }
