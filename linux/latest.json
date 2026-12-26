@@ -1,12 +1,12 @@
 {
   "files": [
     {
-      "name": "Zulipgramm-0.4.30.AppImage",
-      "sha256": "25c820005413cf15a64f2d73ee187ab7280c638931caaf67666bf5eb1b72055c"
+      "name": "Zulipgramm-0.4.31.AppImage",
+      "sha256": "98a47c2f1ec633dedbf24910bdd7de8a1725a5b6a64cc1f9a3345031da3f37e1"
     },
     {
-      "name": "zulipgramm_0.4.30_amd64.deb",
-      "sha256": "f8085816ee67db4e856f3d053cceeab9c239010efa175a1d949d937be7dbcddf"
+      "name": "zulipgramm_0.4.31_amd64.deb",
+      "sha256": "3e554a258f0bbe6f689eb73bc1aa1d23dc9c1025ac4652f7a8018f2a1d0810ee"
     }
   ]
 }
